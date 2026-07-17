@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282821052598",
+    "project_id": "supper-c4b2f",
+    "storage_bucket": "supper-c4b2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282821052598:android:2cfd5929aa47e0d0153e17",
+        "android_client_info": {
+          "package_name": "com.example.supper_culce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBReJpu0nMYND4PogqbgwjETPhobiHBFN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
