@@ -10,12 +10,15 @@ import 'widgets/person_info_card.dart';
 import 'widgets/person_status_card.dart';
 
 class PersonDetails extends StatelessWidget {
-  const PersonDetails({super.key});
+  final PersonModel person;
+
+  const PersonDetails({
+    super.key,
+    required this.person,
+  });
 
   @override
   Widget build(BuildContext context) {
-    final PersonModel person =
-        ModalRoute.of(context)!.settings.arguments as PersonModel;
 
     return Scaffold(
       appBar: AppBar(
@@ -47,11 +50,7 @@ class PersonDetails extends StatelessWidget {
             const SizedBox(height: 20),
             ActionButtons(
               onEdit: () {
-                Navigator.pushNamed(
-                  context,
-                  "/editPerson",
-                  arguments: person,
-                );
+                // TODO: Implement edit screen
               },
               onArchive: () {},
               onPrint: () {},

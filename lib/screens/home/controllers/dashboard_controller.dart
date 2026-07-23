@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../../data/models/person_model.dart';
+import '../../../models/person_model.dart';
 import '../../../data/repositories/person_repository.dart';
 
 class DashboardController extends ChangeNotifier {

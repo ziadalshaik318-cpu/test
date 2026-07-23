@@ -5,6 +5,7 @@ import '../screens/add_person/add_person_screen.dart';
 import '../screens/auth/forgot_password.dart';
 import '../screens/auth/login.dart';
 import '../screens/auth/register.dart';
+import '../screens/details/person_details.dart';
 import '../screens/home/dashboard.dart';
 import '../screens/reports/reports_screen.dart';
 import '../screens/search/search_screen.dart';
@@ -42,8 +43,9 @@ class AppRouter {
       ),
       GoRoute(
         path: '/details',
-        builder: (context, state) =>
-            const _PlaceholderScreen(title: 'Person Details'),
+        builder: (context, state) => PersonDetails(
+          person: state.extra as dynamic,
+        ),
       ),
       GoRoute(
         path: '/search',

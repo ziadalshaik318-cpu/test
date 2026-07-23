@@ -98,7 +98,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       labelText: "Email",
                       prefixIcon: Icon(Icons.email),
                     ),
-                    validator: (v) => v!.contains("@") ? null : "Invalid Email",
+                    validator: (v) => v == null || !v.contains("@") ? "Invalid Email" : null,
                   ),
                   const SizedBox(height: 20),
                   TextFormField(

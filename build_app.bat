@@ -8,7 +8,7 @@ REM Set JAVA_HOME for Android build
 set "JAVA_HOME=C:\Program Files\Android\Android Studio\jbr"
 
 REM Navigate to project directory
-cd /d "d:\New folder (2)\supper_culce"
+cd /d "E:\New folder (2)\test"
 
 REM Clean previous builds
 echo Cleaning Flutter build...

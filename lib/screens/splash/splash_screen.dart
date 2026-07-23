@@ -85,7 +85,7 @@ class _SplashScreenState extends State<SplashScreen>
                     ).animate().fade(duration: 900.ms).scale(),
                     const SizedBox(height: 30),
                     Text(
-                      "Narotow",
+                      "جمعية رعاية الأيتام",
                       style:
                           Theme.of(context).textTheme.headlineMedium?.copyWith(
                                 color: Colors.white,
